@@ -1,0 +1,23 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local model artifacts
+artifacts/
+*.joblib
+
+# IDE/OS noise
+.DS_Store
+Thumbs.db

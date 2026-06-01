@@ -1,0 +1,9 @@
+text,label
+"Urgent: verify your account now at http://fake-bank-secure-login.com",phishing
+"Your package is delayed. Confirm details to avoid cancellation.",phishing
+"Important payroll update: click this link to avoid suspension",phishing
+"Security alert: unusual login attempt, reset password immediately",phishing
+"Team meeting moved to 3 PM tomorrow in conference room B",legit
+"Attached are the Q2 financial reports for your review",legit
+"Lunch tomorrow? Let's meet near the office cafeteria.",legit
+"Reminder: submit your timesheet by Friday afternoon",legit
